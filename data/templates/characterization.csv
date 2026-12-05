@@ -1,0 +1,1 @@
+measurement_id,batch_id,measurement_date,parameter,value,unit,method,instrument_model,measurement_temperature_c,medium_or_diluent,technical_replicate,independent_batch_replicate,timepoint,raw_file_path,data_source,data_quality,notes
