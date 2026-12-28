@@ -1,7 +1,7 @@
 """Streamlit interface for the BioFormulation Digital Twin prototype."""
 import streamlit as st
-from src.bioformulation.predict import predict
-from src.bioformulation.optimise import rank_candidates
+from bioformulation.predict import predict
+from bioformulation.optimise import rank_candidates
 
 st.set_page_config(page_title="BioFormulation Digital Twin", page_icon="🧪", layout="wide")
 st.title("BioFormulation Digital Twin")
