@@ -1,5 +1,5 @@
-from src.bioformulation.synthetic import generate_synthetic_data
-from src.bioformulation.data import FEATURES, TARGETS
+from bioformulation.synthetic import generate_synthetic_data
+from bioformulation.data import FEATURES, TARGETS
 
 
 def test_synthetic_data_schema_and_provenance():
