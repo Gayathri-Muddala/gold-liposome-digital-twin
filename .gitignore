@@ -29,3 +29,11 @@ data/processed/*
 *.tiff
 *.xlsx
 *.zip
+
+# Generated demonstration data and trained artifacts
+data/synthetic/*
+!data/synthetic/.gitkeep
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
